@@ -1,0 +1,43 @@
+:root {
+  color-scheme: light;
+  --paper: #f7f6ed;
+  --ink: #183834;
+  --muted: #46615d;
+  --line: #d4ddd2;
+  --gold: #ffe090;
+  --green: #125947;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.65;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: var(--green); text-underline-offset: .18em; }
+a:focus-visible { outline: .18rem solid var(--green); outline-offset: .2rem; }
+.skip { position: absolute; left: .5rem; top: .5rem; padding: .55rem; background: var(--paper); }
+.skip:not(:focus) { clip-path: inset(50%); white-space: nowrap; }
+.layout { width: min(46rem, calc(100% - 2.5rem)); margin-inline: auto; }
+.site-header { border-bottom: 1px solid var(--line); }
+.site-header nav { display: flex; align-items: center; justify-content: space-between; gap: .5rem 1.5rem; flex-wrap: wrap; padding-block: .7rem; }
+.brand { display: inline-flex; align-items: center; gap: .5rem; font-weight: 770; color: var(--ink); text-decoration: none; }
+.coin { display: grid; place-items: center; width: 1.65rem; height: 1.65rem; background: var(--gold); border: 1px solid #9e7927; border-radius: 50%; color: var(--ink); }
+.links, .languages { display: flex; gap: .55rem 1.15rem; flex-wrap: wrap; }
+.links a, .languages a { display: inline-block; padding: .45rem .15rem; }
+a[aria-current] { font-weight: 750; }
+main { padding-block: clamp(2rem, 6vw, 4rem); }
+h1, h2, h3 { line-height: 1.25; }
+h1 { font-size: clamp(2.2rem, 7vw, 4rem); letter-spacing: -.045em; margin: 0 0 1.1rem; }
+h1 span, .intro span, .cards span { display: block; }
+h1 span { font-size: .51em; color: var(--muted); letter-spacing: -.02em; margin-top: .4rem; }
+h2 { font-size: clamp(1.45rem, 4vw, 1.9rem); margin: 0 0 1.5rem; }
+h3 { font-size: 1.1rem; margin: 1.45rem 0 .35rem; }
+p { margin: 0; overflow-wrap: anywhere; }
+.intro { font-size: 1.2rem; color: var(--muted); }
+.document { padding-block: 1.7rem; margin-top: 1rem; border-top: 1px solid var(--line); }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; margin-top: 2rem; }
+.cards a { padding: 1rem 1.2rem; border: 1px solid var(--line); border-radius: .75rem; background: #fffdf5; color: var(--muted); text-decoration: none; }
+.cards strong { display: block; color: var(--ink); margin-bottom: .5rem; font-size: 1.15rem; }
+.cards strong span { color: var(--green); }
+.cards a:hover strong { text-decoration: underline; }
+footer { padding-block: 1.2rem 2rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
